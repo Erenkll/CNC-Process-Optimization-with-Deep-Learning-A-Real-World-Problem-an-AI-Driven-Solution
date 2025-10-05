@@ -1,0 +1,19 @@
+# Core scientific libraries
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+scikit-learn==1.5.2
+
+# Deep learning framework
+tensorflow==2.17.0
+keras==3.4.1
+
+# Signal and statistical analysis
+scipy==1.13.1
+
+# Data visualization enhancements
+seaborn==0.13.2
+
+# Jupyter Notebook support
+notebook==7.2.2
+ipykernel==6.29.5
